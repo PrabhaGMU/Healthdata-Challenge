@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-21T05:52:20.879486+00:00",
+  "_captured_run_id": "r_383de32ade5240c8850ee1c1340f83f7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Final_join_Health_LOS1 (5 rows, 7 columns).",
+    "NOTE: Wrote Final_join_Health_LOS_Age (5 rows, 11 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

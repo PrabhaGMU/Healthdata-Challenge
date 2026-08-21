@@ -1,0 +1,7 @@
+
+  Obs  Gender     race  medical_history_3  patient_id
+    1          Chinese                           1001
+    2          Indians                           1002
+    3          Chinese                           1003
+    4          Indians                           1004
+    5          Malay                             1005

@@ -1,0 +1,15 @@
+                    The CORR Procedure
+                       2 Variables:    tot_amount   LOS
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+tot_amount        10  33515.00000  23953.28845  335150.00000  8100.00000  76300.00000
+LOS               10      7.50000      4.37798      75.00000     2.00000     15.00000
+   Pearson Correlation Coefficients, N = 10
+          Prob > |r| under H0: Rho=0
+            tot_amount       LOS
+--------  --------  --------
+tot_amount   1.00000   0.89391
+              .       0.0005
+LOS        0.89391   1.00000
+            0.0005      .

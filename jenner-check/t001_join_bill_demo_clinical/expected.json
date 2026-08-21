@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-21T05:51:38.311213Z",
+  "_captured_run_id": "r_e39e1d3a8823492faa19a6c0303e004b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table Newbill created.",
+    "NOTE: Table Demo_Clinical created.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

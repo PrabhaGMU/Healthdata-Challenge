@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_ttest_gender_cost",
+  "source_file": "SAS Codes/Holmusk-2.sas",
+  "source_blob_sha": "7e69803abce8eb2f269ece13ca00b2974e79e579",
+  "source_commit": "a1b53840c03b721ed8651ecb8cbc8335691af2f8",
+  "notes": "Adapted the PROC TTEST call (line 361-364 of Holmusk-2.sas) verbatim -- the Gender-vs-total-cost test the author's README reports (p > .05, not significant). Replaced the upstream regression_only_Final dependency with a small inline table of Gender1 (0/1) and Final_cost."
+}

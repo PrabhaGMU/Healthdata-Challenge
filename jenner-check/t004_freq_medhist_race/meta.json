@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_freq_medhist_race",
+  "source_file": "SAS Codes/Holmusk-2.sas",
+  "source_blob_sha": "7e69803abce8eb2f269ece13ca00b2974e79e579",
+  "source_commit": "a1b53840c03b721ed8651ecb8cbc8335691af2f8",
+  "notes": "Adapted the PROC FREQ two-way table call (line 303-305 of Holmusk-2.sas): medical_history_7*race with norow/nocol options, run unmodified. Replaced the upstream Healthdata_descriptive_only dependency (built several steps earlier from joined/recoded data) with a small inline table carrying the same two columns."
+}
