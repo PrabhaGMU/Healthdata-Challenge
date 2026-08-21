@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_glm_regression",
+  "source_file": "SAS Codes/Holmusk-2.sas",
+  "source_blob_sha": "7e69803abce8eb2f269ece13ca00b2974e79e579",
+  "source_commit": "a1b53840c03b721ed8651ecb8cbc8335691af2f8",
+  "notes": "Adapted the PROC GLM multiple linear regression call (line 368-372 of Holmusk-2.sas) verbatim, including SOLUTION CLPARM options -- this is the analysis the repo is titled after. Replaced the upstream regression_only_Final dependency (built through several joins/recodes earlier) with an inline 25-row synthesized table over the same 18 predictor columns, sized comfortably above the predictor count to avoid a saturated/perfect-fit degenerate model."
+}

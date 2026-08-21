@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_corr_cost_los",
+  "source_file": "SAS Codes/Holmusk-2.sas",
+  "source_blob_sha": "7e69803abce8eb2f269ece13ca00b2974e79e579",
+  "source_commit": "a1b53840c03b721ed8651ecb8cbc8335691af2f8",
+  "notes": "Adapted the PROC CORR call (line 354-356 of Holmusk-2.sas) verbatim, including PLOTS=SCATTER(NVAR=all) ODS graphics option -- this is the headline correlation the author's README reports (tot_amount vs LOS). Replaced the upstream Final_table_Descriptive_stat dependency with a small inline table of the same two continuous columns."
+}

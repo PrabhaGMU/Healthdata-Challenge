@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-21T05:53:25.127001+00:00",
+  "_captured_run_id": "r_6d6e53a70c564b44a3523bb032b1d926",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Healthdata_descriptive_only (10 rows, 2 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

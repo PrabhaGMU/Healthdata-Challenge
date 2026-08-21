@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_los_age_calc",
+  "source_file": "SAS Codes/Holmusk-2.sas",
+  "source_blob_sha": "7e69803abce8eb2f269ece13ca00b2974e79e579",
+  "source_commit": "a1b53840c03b721ed8651ecb8cbc8335691af2f8",
+  "notes": "Adapted the Length-of-Stay and Age preprocessing DATA steps (lines 111-128 of Holmusk-2.sas): input() date parsing with YYMMDDD. informat plus intck('day', ...) arithmetic. Original reads from Final_join_health built earlier from 4 joined CSVs; replaced with a small inline table carrying character admission/discharge/birth dates in the same YYYY/MM/DD shape PROC IMPORT would produce."
+}

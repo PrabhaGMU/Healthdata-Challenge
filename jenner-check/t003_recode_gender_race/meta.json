@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_recode_gender_race",
+  "source_file": "SAS Codes/Holmusk-2.sas",
+  "source_blob_sha": "7e69803abce8eb2f269ece13ca00b2974e79e579",
+  "source_commit": "a1b53840c03b721ed8651ecb8cbc8335691af2f8",
+  "notes": "Adapted the Gender/Race/medical_history_3 recoding DATA step (lines 133-146 of Holmusk-2.sas) verbatim, including the author's numeric-into-character-variable assignments (Gender=0/1). Replaced the upstream Final_join_Health_LOS_Age dependency with a small inline table carrying the same mixed-case gender codes and inconsistent race spellings ('chinese', 'India', 'Indian') the recode logic normalizes."
+}

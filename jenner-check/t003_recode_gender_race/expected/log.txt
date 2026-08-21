@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Final_join_Health_LOS_Age
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote Final_join_Health_LOS_Age (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA recoding_Final_join_Health_LOS
+
+NOTE: Character values have been converted to numeric values at the places given by: (Line):(Column).
+
+NOTE: Read 5 rows from Final_join_Health_LOS_Age.
+NOTE: Wrote recoding_Final_join_Health_LOS (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=recoding_Final_join_Health_LOS
+
+NOTE: PROC PRINT completed: 5 observations printed, 4 variables

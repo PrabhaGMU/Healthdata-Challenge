@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-21T05:53:56.872131+00:00",
+  "_captured_run_id": "r_0fe1ba41aa56404ba559001f715b9f7f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Final_table_Descriptive_stat (10 rows, 3 columns).",
+    "NOTE: PROC CORR ODS Graphics generated."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
